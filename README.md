@@ -29,7 +29,7 @@ Sou desenvolvedor focado em resolver problemas reais através de código limpo, 
 
 | Projeto | Descrição | Link |
 | :--- | :--- | :--- |
-| **Agenda Lash v2** | Plataforma SaaS de gestão para estúdios de lash design com arquitetura Multi-Tenant, PHP, PostgreSQL, Redis e Evolution API. | [Acessar](https://estudio-saas-rosy.vercel.app) |
+| **Agenda Lash v2** | Plataforma SaaS de gestão para estúdios de lash design com arquitetura Multi-Tenant, PHP, PostgreSQL, Redis e Evolution API *(em desenvolvimento)*. | *Em breve* |
 | **PixelForge** | Aplicação web publicada na Vercel. | [Acessar](https://pixelforge-web.vercel.app/) |
 | **Portfólio Pessoal** | Meu site pessoal reunindo projetos, experiências e contatos. | [Acessar](https://cauavitorio-dev.vercel.app/) |
 | **Sistema PDV** | Sistema web de Ponto de Venda em desenvolvimento. | *Em breve* |
